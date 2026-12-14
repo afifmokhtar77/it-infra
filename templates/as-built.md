@@ -10,32 +10,51 @@
 [What this system is and why it exists]
 
 ## Diagram
-![Diagram](diagram.png)
+![[System name] Topology](diagram-name.png)
 
 ## Hardware
-| Device | Model | CPU | RAM | Storage | Role |
-|---|---|---|---|---|---|
+| Device | Model | CPU | RAM | Storage | Role | OS |
+|---|---|---|---|---|---|---|
 
 ## Network
-| Device / VM | IP Address | VLAN | Gateway | DNS | Notes |
-|---|---|---|---|---|---|
+Network: `x.x.x.x/xx`, gateway `x.x.x.x`
+
+### IP Address Plan
+| Range | Use |
+|---|---|
+
+### Assigned Addresses
+| Device | IP Address | Method |
+|---|---|---|
+
+## Host Configuration
+| Item | Setting |
+|---|---|
+
+### Storage
+| Storage | Type | Holds |
+|---|---|---|
 
 ## Services / VMs
-| Name | Host | OS | Purpose | Resources |
-|---|---|---|---|---|
+| VM ID | Name | OS | vCPU | RAM | Disk | Network | IP |
+|---|---|---|---|---|---|---|---|
 
 ## Access & Management
-| System | Method | Address / Port | Notes |
-|---|---|---|---|
+| From | To | Method |
+|---|---|---|
 
-[No real passwords. Note where credentials are stored instead]
+No passwords are stored in this document. [Note where credentials are kept instead]
 
 ## Backup & Recovery
-[What is backed up, how often, where to, how to restore]
+| Item | Detail |
+|---|---|
 
 ## Known Issues / Limitations
-[Current limits or open problems]
+- [Current limits or open problems]
 
 ## Change Log
 | Date | Change | Reason |
 |---|---|---|
+
+## Planned Next
+- [Upcoming work]

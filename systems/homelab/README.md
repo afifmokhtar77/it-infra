@@ -90,6 +90,7 @@ No passwords are stored in this document.
 |---|---|---|
 | 2026-12-14 | Installed Proxmox VE on PC2; configured repositories, updates, lid action, SSH keys | Build hypervisor host |
 | 2026-12-14 | Created VM 100 ubuntu-srv01 (192.168.0.20) | First server VM |
+| 2026-12-15 | Added network topology diagram v1 | Document current design |
 
 ## Planned Next
 - Install qemu-guest-agent in ubuntu-srv01
