@@ -11,12 +11,12 @@ Simulates a small company IT environment for hands-on practice: a virtualisation
 host running Linux and Windows servers, with firewall and network labs planned.
 
 ## Diagram
-[Add diagram]
+![Homelab Network Topology](Homelab-Network-Topology.png)
 
 ## Hardware
 | Device | Model | CPU | RAM | Storage | Role | OS |
 |---|---|---|---|---|---|---|
-| PC1 | Main laptop | Intel i5-3230M | 16 GB | WD PC SN730 512 GB NVMe SSD | Admin workstation (SSH, web management, RDP) | Windows | |
+| PC1 | Main laptop | Intel i5-1135G7 | 16 GB | WD PC SN730 512 GB NVMe SSD | Admin workstation (SSH, web management, RDP) | Windows |
 | PC2 | MSI GT60 | Intel i5-3230M | 8 GB | Hitachi HTS727575 750 GB HDD (Proxmox) + second HDD | Hypervisor host, runs 24/7 | Proxmox VE (Debian 13 "trixie") |
 | PC3 | Desktop | AMD Ryzen 5 1600 | 16 GB | Kingston NV3 1 TB NVMe SSD | Network lab (GNS3/EVE-NG, planned) | Windows |
 
