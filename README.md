@@ -1,19 +1,32 @@
 # IT Infrastructure Portfolio
 
-A personal portfolio documenting my hands-on work in IT infrastructure, mainly focused on networking and system administration.
+Hands-on networking and IT infrastructure work, documented to industry standards.
+Targeting Network Support, NOC and Junior Network Engineer roles.
 
-This repository contains labs, troubleshooting case studies, and technical notes from my practical experience.
+## Certifications
 
-## Areas of Interest
+- Cisco Certified Network Associate (CCNA)
 
-- Networking
-- IT Support (hardware, storage, OS)
-- System Administration
+## Education
+
+- Bachelor of Computer Science (Hons) Computer Networks, in progress
+- Diploma in Electronic Engineering (Communication)
+
+## Focus Areas
+
+- **Networking** (primary): switching, routing, network services, troubleshooting
+- **Supporting skills**: hardware, storage, OS troubleshooting, server administration
+
+## Repository Structure
+
+| Folder | Contents |
+|---|---|
+| `networking/labs/` | Network lab reports |
+| `networking/case-studies/` | Network incident reports |
+| `systems/case-studies/` | Hardware/OS incident reports |
+| `systems/homelab/` | Homelab as-built documentation |
+| `templates/` | Standard templates used for all documentation |
 
 ## Projects
 
-### Systems
-
-- [Boot Failure (0xc000000e) After NVMe SSD Replacement](systems/case-studies/01-boot-failure-nvme-replacement/README.md)
-
-I'm continuously adding new labs and documenting what I learn along the way.
+Work in progress. Labs and incident reports are being added.
