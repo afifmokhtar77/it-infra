@@ -29,4 +29,6 @@ Targeting Network Support, NOC and Junior Network Engineer roles.
 
 ## Projects
 
-Work in progress. Labs and incident reports are being added.
+| Project | Description |
+|---|---|
+| [Homelab](systems/homelab/README.md) | Proxmox virtualisation lab simulating a small company network |
