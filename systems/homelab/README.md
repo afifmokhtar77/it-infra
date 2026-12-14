@@ -3,7 +3,7 @@
 | Field | Detail |
 |---|---|
 | Last updated | 2026-12-14 |
-| Owner | John |
+| Owner | Afif |
 | Status | In service |
 
 ## Overview
